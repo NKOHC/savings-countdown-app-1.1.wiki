@@ -37,13 +37,14 @@ Welcome to the savings-countdown-app-1.1 wiki!
 
 ### 关键页面原型
 #### 添加/编辑储蓄目标
+![编辑目标](https://github.com/user-attachments/assets/effeff34-d4db-4b5c-8827-c86e5435c5c5)
 
 1. 点击添加按钮，可弹窗编辑目标信息：包含目标名称、目标金额、当前已完成金额、每次还款金额、还款周期与频次、激励语、删除按钮等信息。
 2. 点击保存后，回到主页，展示当前目标。（在主页目标下，可点击再次编辑此目标。编辑后，改变目标的进度信息，还款记录不变）
 3. 点击文字删除按钮，展示通用的确认弹窗——“确定要删除此目标吗？”——按钮显示为确认、取消。点击确认按钮，返回目标主页，顺序获取目标信息展示；点击取消后，留在此页面；
 
 #### 主页展示当前目标
-![图片](https://docimg5.docs.qq.com/image/AgAABbyWN-shKfHJBvZD5bZNvMGOUNYW.png?w=1440&h=900)
+![image](https://github.com/user-attachments/assets/dbebada9-988d-4cbb-9c07-1407012c7d2d)
 1、主页展示当前目标
    - 显示目标进度（图标、名称、还款进度条、本月还款目标）
    - 提供"标记完成"按钮
@@ -52,18 +53,19 @@ Welcome to the savings-countdown-app-1.1 wiki!
 2、点击【标记完成】按钮，唤起标记完成的弹窗；
 
 #### 标记完成功能
-![图片](https://docimg10.docs.qq.com/image/AgAABbyWN-sKAKz7BKpDtrW4v-ACNY6p.png?w=1440&h=900)
+![image](https://github.com/user-attachments/assets/e8da24e3-1f9f-45be-a40d-0f3d48e3c17c)
 1、在弹窗内，输入本次完成的还款金额、备注、以及调整还款日期（默认选中今日。可编辑）
 2、点击提交按钮，保存当前数据，返回目标主页，并刷新数据；
 
 
 #### 查看还款记录
-![图片](https://docimg8.docs.qq.com/image/AgAABbyWN-thEyekvrBEGZwAwhcYkT_a.png?w=1440&h=900)
+![image](https://github.com/user-attachments/assets/223c6cd7-6f07-4008-b1cf-c60836cab27b)
 1、 查看还款记录，可倒序查看还款的时间、金额、备注。此信息来自【标记完成】的弹窗操作。可点击【修改】按钮，进行内容编辑；
 2、点击左上角返回按钮，返回目标主页；
 
 #### 目标列表
-![图片](https://docimg3.docs.qq.com/image/AgAABbyWN-uhmgtCIwBAzL0cekMhh6Mt.png?w=1440&h=900)
+![image](https://github.com/user-attachments/assets/167700f6-15e7-404a-a8cb-7cac70ad154d)
+
   1、- 查看所有创建的目标
    - 切换当前显示的目标
 2、点击主页【查看目标列表】，按创建时间顺序排布，最新创建的目标在列表最底部。点击可选择，在主页查看此目标；
