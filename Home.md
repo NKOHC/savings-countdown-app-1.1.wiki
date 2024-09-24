@@ -33,10 +33,11 @@ Welcome to the savings-countdown-app-1.1 wiki!
 
 # 页面流程图
 1. 绘制主要页面之间的关系：
-![图片](https://docimg5.docs.qq.com/image/AgAABbyWN-ulaycSglRFFpwvNpQG44oP.png?w=9156&h=4798)
+![image](https://github.com/user-attachments/assets/265ed48d-7f56-497b-9cd2-9889dfbbe811)
+
 ### 关键页面原型
 #### 添加/编辑储蓄目标
-![图片](https://docimg1.docs.qq.com/image/AgAABbyWN-svQFm5a6tBcrOJqkM-sD5b.png?w=1440&h=900)
+
 1. 点击添加按钮，可弹窗编辑目标信息：包含目标名称、目标金额、当前已完成金额、每次还款金额、还款周期与频次、激励语、删除按钮等信息。
 2. 点击保存后，回到主页，展示当前目标。（在主页目标下，可点击再次编辑此目标。编辑后，改变目标的进度信息，还款记录不变）
 3. 点击文字删除按钮，展示通用的确认弹窗——“确定要删除此目标吗？”——按钮显示为确认、取消。点击确认按钮，返回目标主页，顺序获取目标信息展示；点击取消后，留在此页面；
